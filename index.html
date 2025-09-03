@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore API & JSON</title>
+
+    <!-- font-awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        #post-container{
+            max-width: 1100px;
+            margin: 50px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 50px;
+        }
+        .post-card{
+            padding: 10px;
+            height: 100%;
+            /* border: 1px solid teal; */
+            border-radius: 10px 0;
+            background-color: bisque;
+            box-shadow: 0 2px 5px 2px pink;
+        }
+        .post-card p{
+            text-align: justify;
+        }
+
+        /* todo  */
+        .todo-card{
+            padding: 10px;
+            margin: 20px;
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            border-radius: 10px 0;
+            box-shadow: 0 2px 5px 2px pink;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>API and JSON Introduction: </h1>
+        <button id="load-btn">Load JSON Data</button>
+        <br>
+        <br>
+        <br>
+        <button onclick="loadPosts()">Load Posts</button>
+        <br>
+        <br>
+        <br>
+
+        <div id="post-container">
+            
+        </div>
+
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <hr>
+        <hr>
+        <hr>
+        <hr>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <h2>To Do List:</h2>
+        <div id="todo-container">
+
+        </div>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+        <br>
+    </main>
+
+<script src="./js/script.js"></script>
+<script src="./js/todo.js"></script>
+</body>
+</html>
